@@ -1,0 +1,25 @@
+[
+    {
+        "url": "https://raw.githubusercontent.com/senkuboy0-cyber/AniNight/builds/Hanime.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "Hanime",
+        "internalName": "Hanime",
+        "authors": [
+            "cosmix-extensions"
+        ],
+        "description": "Anime streaming with trending, recently added titles and series grouping.",
+        "fileSize": 31630,
+        "repositoryUrl": "https://github.com/senkuboy0-cyber/AniNight",
+        "language": "en",
+        "tvTypes": [
+            "Others"
+        ],
+        "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://hanime.tv/home&size=128",
+        "apiVersion": 1,
+        "fileHash": "sha256-3c2d3f3dc21103e586948805c97baebb28cc67d92ac34d6d0f83d1f2eaf6e1f9",
+        "jarFileSize": 119811,
+        "jarUrl": "https://raw.githubusercontent.com/senkuboy0-cyber/AniNight/builds/Hanime.jar",
+        "jarHash": "sha256-2d74d3e5c4b173914da182d384fdc0cc9f32b09dd1379f21c801b21d873d0f58"
+    }
+]

@@ -1,0 +1,9 @@
+{
+  "name": "AniNight Hub",
+  "iconUrl": "https://raw.githubusercontent.com/senkuboy0-cyber/AniNight/refs/heads/main/assets/icons/hanime.png",
+  "description": "Anime streaming extensions for CloudStream",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/senkuboy0-cyber/AniNight/builds/plugins.json"
+  ]
+}
